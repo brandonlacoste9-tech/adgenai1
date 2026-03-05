@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REJOINDRE LES 50 FONDATEURS | Q-MÉTIER x Maximus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --gold: #daa520;
+            --black: #0d0d0d;
+            --purple: #4b0082;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--black);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1a0033 0%, var(--black) 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .portal {
+            background: var(--glass);
+            border: 1px solid var(--gold);
+            padding: 50px;
+            border-radius: 30px;
+            max-width: 600px;
+            width: 100%;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 0 50px rgba(218, 165, 32, 0.2);
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+        }
+
+        p {
+            opacity: 0.7;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.7em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 8px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(218, 165, 32, 0.3);
+            color: #fff;
+            border-radius: 10px;
+            font-size: 1em;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 10px var(--gold);
+        }
+
+        .btn-submit {
+            background-color: var(--gold);
+            color: #000;
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 1.1em;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #fff;
+            box-shadow: 0 0 30px var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .footer-note {
+            font-size: 0.7em;
+            opacity: 0.4;
+            margin-top: 40px;
+        }
+
+        .imperial-seal {
+            width: 80px;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="portal">
+        <h1 id="portal-title">🏛️ ORDRE DES FONDATEURS</h1>
+        <p id="portal-desc">Vous avez été sélectionné pour rejoindre l'élite des 50 Fondateurs de l'Empire Maximus.
+            Garantissez votre souveraineté sur le marché luxueux de demain.</p>
+
+        <form id="founding-form" action="/apply_onboarding" method="POST">
+            <div class="form-group">
+                <label for="company">Entreprise (Exacte)</label>
+                <input type="text" id="company" name="company" placeholder="Ex: Plomberie Levine Bros Inc." required>
+            </div>
+            <div class="form-group">
+                <label for="name">Nom du Dirigeant</label>
+                <input type="text" id="name" name="name" placeholder="Ex: Jean-Sébastien" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Officiel</label>
+                <input type="email" id="email" name="email" placeholder="Ex: direction@entreprise.ca" required>
+            </div>
+            <div class="form-group">
+                <label for="type">Secteur d'Expertise</label>
+                <select id="type" name="type" required>
+                    <option value="Plomberie">Plomberie</option>
+                    <option value="Electricite">Électricité</option>
+                    <option value="Renovation">Rénovation Générale / RBQ</option>
+                    <option value="Excavation">Excavation / Fondations</option>
+                    <option value="Toitures">Toitures / Enveloppe</option>
+                    <option value="Autre">Autre Métier d'Elite</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="rbq">Numéro de Licence RBQ</label>
+                <input type="text" id="rbq" name="rbq" placeholder="Ex: 57XX-XXXX-01" required>
+            </div>
+
+            <button type="submit" class="btn-submit">SCELLER MON INSCRIPTION</button>
+        </form>
+
+        <div class="footer-note">
+            © 2026 MAXIMUS IMPERIAL CONGLOMERATE | Q-MÉTIER & Q-EMPLOIS | SOUVERAINETÉ ET DISCIPLINE
+        </div>
+    </div>
+
+</body>
+
+</html>

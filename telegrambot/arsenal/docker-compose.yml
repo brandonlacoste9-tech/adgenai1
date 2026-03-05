@@ -1,0 +1,60 @@
+version: '3.8'
+
+services:
+  # 🦞 OpenClaw Gateway: The WebSocket Hub
+  openclaw:
+    image: ghcr.io/openclaw/gateway:latest
+    container_name: openclaw-gateway
+    environment:
+      - PORT=18789
+    volumes:
+      - ./.openclaw:/root/.openclaw
+    restart: always
+
+  # 🧠 Ollama: Local LLM Server
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama-server
+    volumes:
+      - ./ollama_data:/root/.ollama
+    restart: always
+
+  # 🤖 Maximus Bot: The Telegram Core
+  maximus-bot:
+    build: .
+    container_name: maximus-telegram-bot
+    depends_on:
+      - openclaw
+      - ollama
+    env_file:
+      - .env
+    command: python bot.py
+    restart: always
+
+  # 🏛️ Maximus Sovereign: 24/7 Orchestrator
+  maximus-sovereign:
+    build: .
+    container_name: maximus-persistence-engine
+    depends_on:
+      - openclaw
+      - ollama
+    env_file:
+      - .env
+    command: python sovereign_247_mode.py
+    restart: always
+
+  # 💬 Dialogflow CX Bridge: Conversational Production Layer
+  maximus-webhook:
+    build: .
+    container_name: maximus-gcp-webhook
+    ports:
+      - "5000:5000"
+    depends_on:
+      - openclaw
+    env_file:
+      - .env
+    command: python gcp_dialogflow_webhook.py
+    restart: always
+
+volumes:
+  ollama_data:

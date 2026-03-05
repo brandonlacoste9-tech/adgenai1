@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPERIAL OUTREACH COMMAND | Maximus Sovereign Command</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --gold: #daa520;
+            --black: #0d0d0d;
+            --purple: #4b0082;
+            --blue: #0000FF;
+            --teal: #008080;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--black);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1a0033 0%, var(--black) 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--gold);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 2.8em;
+            letter-spacing: 4px;
+        }
+
+        .subtitle {
+            font-size: 0.9em;
+            letter-spacing: 5px;
+            opacity: 0.6;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section {
+            background: var(--glass);
+            border: 1px solid rgba(218, 165, 32, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(218, 165, 32, 0.1);
+            padding-bottom: 10px;
+        }
+
+        .email-list {
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .email-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .email-item:hover {
+            border-color: var(--gold);
+            transform: translateX(5px);
+        }
+
+        .info h3 {
+            font-size: 1em;
+            color: var(--gold);
+        }
+
+        .info p {
+            font-size: 0.8em;
+            opacity: 0.6;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            text-transform: uppercase;
+            transition: 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-recruit {
+            background-color: var(--blue);
+            color: #fff;
+        }
+
+        .btn-revenue {
+            background-color: var(--teal);
+            color: #fff;
+        }
+
+        .btn-recruit:hover,
+        .btn-revenue:hover {
+            filter: brightness(1.3);
+            box-shadow: 0 0 15px currentColor;
+        }
+
+        .treasury-card {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .stat {
+            border: 1px solid var(--gold);
+            padding: 20px;
+            border-radius: 15px;
+            flex: 1;
+            margin: 0 10px;
+            background: rgba(218, 165, 32, 0.05);
+        }
+
+        .stat-val {
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        .stat-lab {
+            font-size: 0.7em;
+            opacity: 0.5;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .certificate-preview {
+            margin-top: 30px;
+            text-align: center;
+            padding: 20px;
+            border: 2px dashed rgba(218, 165, 32, 0.3);
+            border-radius: 15px;
+        }
+
+        .certificate-preview a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        .certificate-preview a:hover {
+            text-decoration: underline;
+        }
+
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🏛️ IMPERIAL OUTREACH COMMAND 🏛️</h1>
+        <p class="subtitle">MAXIMUS SOVEREIGN COMMAND | OPERATION QUEBEC TAKEOVER</p>
+    </header>
+
+    <div class="dashboard-grid">
+
+        <!-- LABOR PILLAR: RECRUITMENT -->
+        <div class="section">
+            <h2>🛠️ LABOUR HEART: LE RECRUTEMENT DES 50 FONDATEURS</h2>
+            <div class="email-list">
+                <!-- Plomberie -->
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Levine Bros (Plomberie)</h3>
+                        <p>RBQ: 1245-0901-01</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=service@levinebros.ca&su=Invitation : Membre Fondateur Q-MÉTIER (Plomberie)&body=À l'attention de l'équipe de direction,%0D%0A%0D%0ANous lançons Q-MÉTIER, la première plateforme de souveraineté numérique pour les métiers de la construction au Québec. Nous avons identifié votre entreprise pour rejoindre notre programme des 50 Fondateurs.%0D%0A%0D%0AAvantages :%0D%0A- 60 crédits leads GRATUITS.%0D%0A- Priorité sur les demandes locales via le bot Maximus.%0D%0A- Certificat de Distinction Fondateur (voir preview).%0D%0A%0D%0AVeuillez confirmer votre acceptation sur notre portail sécurisé : http://localhost:5000 %0D%0A%0D%0ACordialement,%0D%0AL'Équipe Maximus%0D%0A🏛️ Souveraineté Digitale Québécoise"
+                        target="_blank" class="btn btn-recruit">🚀 RECRUTER</a>
+                </div>
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Kinetic Électrique</h3>
+                        <p>RBQ: 5752-3409-01</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@kineticelectrique.com&su=Invitation : Membre Fondateur Q-MÉTIER (Électricité)&body=Bonjour,%0D%0A%0D%0AJoignez les 50 Fondateurs de Q-MÉTIER. Visibilité premium pour vos maîtres-électriciens.%0D%0A- 60 crédits leads GRATUITS.%0D%0A- Zéro commission.%0D%0A%0D%0ASignature du pacte ici : http://localhost:5000 %0D%0A%0D%0AL'Équipe Maximus"
+                        target="_blank" class="btn btn-recruit">🚀 RECRUTER</a>
+                </div>
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Apex Reno</h3>
+                        <p>RBQ: 5717-3403-01</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@apexreno.ca&su=Invitation : Membre Fondateur Q-MÉTIER (Rénovation)&body=Rejoignez l'élite des rénovateurs sur Q-MÉTIER. Programme Fondateur ouvert.%0D%0A%0D%0APortail d'inscription : http://localhost:5000 %0D%0A%0D%0AL'Équipe Maximus"
+                        target="_blank" class="btn btn-recruit">🚀 RECRUTER</a>
+                </div>
+            </div>
+
+            <div class="certificate-preview">
+                <a href="founding_partner_certificate.html" target="_blank">📜 VOIR L'APERÇU DU CERTIFICAT IMPÉRIAL</a>
+            </div>
+        </div>
+
+        <!-- REVENUE PILLAR: AD REVENUE -->
+        <div class="section">
+            <h2>💎 REVENUE HEART: HOSPITALITÉ & GEMS</h2>
+            <div class="treasury-card">
+                <div class="stat">
+                    <div class="stat-val">$18.5K</div>
+                    <div class="stat-lab">Revenu Mensuel Est.</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-val">1.4M</div>
+                    <div class="stat-lab">Total Impressions</div>
+                </div>
+            </div>
+
+            <div class="email-list">
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Le Petit Hotel</h3>
+                        <p>Boutique Hotel (Old Montreal)</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@petithotelmontreal.com&su=Opportunité de Revenus Publicitaires : Vrai Québec x Le Petit Hotel&body=Bonjour,%0D%0A%0D%0ANous souhaitons proposer une mise en avant exclusive de votre hôtel dans notre guide Vrai Québec.%0D%0A%0D%0ACordialement,%0D%0AL'Équipe Maximus%0D%0Azyeutequebec@gmail.com"
+                        target="_blank" class="btn btn-revenue">💰 AD REVENUE</a>
+                </div>
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Cloakroom Bar</h3>
+                        <p>Speakeasy Bar (Downtown)</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@cloakroombar.co&su=Collaboration VIP Access : L'Ambiance x Cloakroom Bar&body=Bonjour,%0D%0A%0D%0ANous lançons une intégration 'VIP Access' dans notre bot de conciergerie et souhaitons inclure le Cloakroom.%0D%0A%0D%0ACordialement,%0D%0AL'Équipe Maximus"
+                        target="_blank" class="btn btn-revenue">💰 AD REVENUE</a>
+                </div>
+                <div class="email-item">
+                    <div class="info">
+                        <h3>Hotel Gault</h3>
+                        <p>Boutique Hotel (Old Montreal)</p>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@hotelgault.com&su=Partenariat de Luxe : Maximus x Hotel Gault&body=Bonjour..."
+                        target="_blank" class="btn btn-revenue">💰 AD REVENUE</a>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px; text-align: center;">
+                <p style="font-size: 0.8em; opacity: 0.6;">Utilisez l'échantillon de l'Ad-Desk pour convaincre les
+                    partenaires.</p>
+                <a href="imperial_ad_desk_dashboard.html" target="_blank"
+                    style="color: var(--gold); font-size: 0.8em;">📊 VOIR L'APERÇU DE L'AD-DESK</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 MAXIMUS IMPERIAL CONGLOMERATE | SOUVERAINETÉ NUMÉRIQUE QUÉBÉCOISE | IMPERIAL LEDGER ACTIVE</p>
+    </footer>
+
+</body>
+
+</html>

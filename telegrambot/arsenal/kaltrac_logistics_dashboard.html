@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALTRAC | Maximus Fitness Command</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --imperial-gold: #daa520;
+            --imperial-black: #080808;
+            --imperial-purple: #4b0082;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--imperial-black);
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at top, var(--imperial-purple) 0%, var(--imperial-black) 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 40px;
+            text-align: center;
+            border-bottom: 2px solid var(--imperial-gold);
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(20px);
+            z-index: 100;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            color: var(--imperial-gold);
+            font-size: 2.5em;
+            letter-spacing: 12px;
+        }
+
+        .main-container {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 30px;
+        }
+
+        .dashboard-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('kaltrac_fitness_bg_new_1772632423528.png') center/cover;
+            height: 500px;
+            border-radius: 30px;
+            border: 1px solid var(--imperial-gold);
+            display: flex;
+            align-items: flex-end;
+            padding: 50px;
+            box-shadow: 0 0 60px rgba(75, 0, 130, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-stats {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--imperial-gold);
+            padding: 30px;
+            border-radius: 20px;
+            display: flex;
+            gap: 40px;
+        }
+
+        .hero-stat-item h3 {
+            font-size: 0.8em;
+            opacity: 0.7;
+            color: var(--imperial-gold);
+            margin-bottom: 5px;
+        }
+
+        .hero-stat-item p {
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .sidebar-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--glass);
+            border: 1px solid rgba(218, 165, 32, 0.2);
+            padding: 30px;
+            border-radius: 24px;
+            backdrop-filter: blur(15px);
+        }
+
+        h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--imperial-gold);
+            font-size: 1.1em;
+            margin-bottom: 25px;
+            border-bottom: 1px solid var(--glass);
+            padding-bottom: 15px;
+        }
+
+        .macro-item {
+            margin-bottom: 20px;
+        }
+
+        .macro-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .macro-bar-bg {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .macro-bar-fill {
+            height: 100%;
+            border-radius: 3px;
+            box-shadow: 0 0 10px rgba(218, 165, 32, 0.5);
+        }
+
+        .log-item {
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            margin-bottom: 12px;
+            border: 1px solid transparent;
+            font-size: 0.85em;
+        }
+
+        .log-item:hover {
+            border-color: var(--imperial-gold);
+        }
+
+        .btn-action {
+            background: var(--imperial-gold);
+            color: #000;
+            border: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: bold;
+            width: 100%;
+            cursor: pointer;
+            font-family: 'Cinzel', serif;
+            letter-spacing: 2px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn-action:hover {
+            background: #fff;
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            opacity: 0.4;
+            font-size: 0.8em;
+            font-family: 'Cinzel', serif;
+        }
+
+        @keyframes pulse-glow {
+            0% {
+                box-shadow: 0 0 5px var(--imperial-gold);
+            }
+
+            100% {
+                box-shadow: 0 0 20px var(--imperial-gold);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>🏛️ KALTRAC 🍏</h1>
+        <p style="color: var(--imperial-gold); font-size: 0.8em; letter-spacing: 4px;">CALORIE & FITNESS SOUVERAIN |
+            MAXIMUS COMMAND</p>
+    </header>
+
+    <div class="main-container">
+        <div class="dashboard-hero">
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <h3>CONSOMMATION</h3>
+                    <p>1,840 <span style="font-size: 0.4em; opacity: 0.6;">KCAL</span></p>
+                </div>
+                <div class="hero-stat-item">
+                    <h3>ENTRAÎNEMENT</h3>
+                    <p>45 <span style="font-size: 0.4em; opacity: 0.6;">MIN</span></p>
+                </div>
+                <div class="hero-stat-item">
+                    <h3>OBJECTIF</h3>
+                    <p>82% <span style="font-size: 0.4em; opacity: 0.6;">DÉFI</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-cards">
+            <div class="card">
+                <h2>🧬 MACRONUTRIMENTS</h2>
+                <div class="macro-item">
+                    <div class="macro-label"><span>PROTEINE</span><span>140g / 180g</span></div>
+                    <div class="macro-bar-bg">
+                        <div class="macro-bar-fill" style="width: 77%; background: var(--imperial-gold);"></div>
+                    </div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-label"><span>CARBOHYDRATES</span><span>200g / 250g</span></div>
+                    <div class="macro-bar-bg">
+                        <div class="macro-bar-fill" style="width: 80%; background: #fff;"></div>
+                    </div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-label"><span>LIPIDES</span><span>65g / 80g</span></div>
+                    <div class="macro-bar-bg">
+                        <div class="macro-bar-fill" style="width: 81%; background: #4b0082;"></div>
+                    </div>
+                </div>
+                <button class="btn-action">AJOUTER REPAS IMPÉRIAL</button>
+            </div>
+
+            <div class="card">
+                <h2>📋 JOURNAL DE BORD</h2>
+                <div class="log-item">
+                    <p>💪 <b>MUSCULATION : LOURD</b></p>
+                    <p style="opacity: 0.6; font-size: 0.8em;">Focus: Pecs & Triceps | 550 kcal brûlées</p>
+                </div>
+                <div class="log-item">
+                    <p>🥩 <b>DINER : ENTRECÔTE</b></p>
+                    <p style="opacity: 0.6; font-size: 0.8em;">Portion: 400g | Macros: P 50g / F 35g</p>
+                </div>
+                <div class="log-item" style="opacity: 0.5;">
+                    <p>🥣 DEJEUNER : AVOINE</p>
+                    <p style="opacity: 0.6; font-size: 0.8em;">Portion: 80g | Macros: C 60g</p>
+                </div>
+                <button class="btn-action"
+                    style="background: transparent; color: #fff; border: 1px solid var(--imperial-gold);">SESSION
+                    WORKOUT</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 MAXIMUS IMPERIAL | KALTRAC — UN CORPS SOUVERAIN</p>
+    </footer>
+</body>
+
+</html>
